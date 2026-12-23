@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "typescript": "~7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.4"
   },
   "dependencies": {
     "@design-factory/tokens": "^22.1.1",
